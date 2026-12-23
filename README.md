@@ -51,7 +51,7 @@ definitions are in
 
 ## Licence
 
-GPL-3.0 — see [LICENSE](https://github.com/sanskrit-lexicon/GreekInSanskrit/blob/main/LICENSE)
+CC BY-SA 4.0 — see [LICENSE](https://github.com/sanskrit-lexicon/GreekInSanskrit/blob/main/LICENSE)
 and [CITATION.cff](https://github.com/sanskrit-lexicon/GreekInSanskrit/blob/main/CITATION.cff).
 
 ---
